@@ -1,0 +1,6 @@
+{
+  "name": "DeviceHub",
+  "description": "سیستم مدیریت موجودی دستگاه‌ها، درون‌ریزی اکسل، تولید کپشن هوش مصنوعی و اشتراک‌گذاری در پیام‌رسان‌ها",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
